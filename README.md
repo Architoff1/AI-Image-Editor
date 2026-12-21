@@ -1,4 +1,4 @@
-# AI image editor (offline edition)
+# AI image editor
 
 Type the change you want in plain words ("make it evening", "put him in an office"). FLUX.2 klein 4B
 edits the photo, and the person's face is kept from the original. Everything runs on your own GPU
