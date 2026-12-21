@@ -69,3 +69,11 @@ Example: `APP_CODE=lab123 ./run.sh --lan`
 - Linux and NVIDIA only. Windows, Mac and AMD GPUs are not supported.
 - If an instruction is about the face itself (glasses, make-up), the page says so and offers the
   model's own version.
+  
+  
+Also we have a notebook which can be opened in Google Colab or Kaggle Free T4 GPU environment, just add these secrets:
+1. APP_CODE
+2. NGROK_AUTHTOKEN      [ You can get these   ]
+3. NGROK_DOMAIN         [  from NGROK website ]
+
+and use Run all cell after connecting to GPU session with internet(for kaggle)
