@@ -1,0 +1,13 @@
+# Python packages for the AI image editor (Linux, NVIDIA GPU). run.sh installs these into .venv/.
+# PyTorch from PyPI on Linux already includes CUDA; the machine only needs a recent NVIDIA driver.
+torch>=2.6
+diffusers>=0.43
+transformers>=5.0
+accelerate>=1.0
+bitsandbytes>=0.45
+huggingface_hub>=0.30
+safetensors
+streamlit>=1.50
+opencv-python-headless>=4.9
+numpy
+pillow

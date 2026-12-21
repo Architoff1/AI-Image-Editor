@@ -1,0 +1,8 @@
+.venv/
+wheels/
+models/*
+!models/.gitkeep
+outputs/*
+!outputs/.gitkeep
+__pycache__/
+*.pyc
