@@ -1,11 +1,9 @@
 # AI image editor
 
 Type the change you want in plain words ("make it evening", "put him in an office"). FLUX.2 klein 4B
-edits the photo, and the person's face is kept from the original. Everything runs on your own GPU
-machine; no photo leaves it.
+edits the photo. Everything runs on your own GPU machine; no photo leaves it.
 
-This folder holds only code (under 1 MB). The first `./run.sh` fetches what is missing into this
-folder. After that, it runs without internet.
+The first `./run.sh` fetches requirements, models weights, etc. After that, it can run without internet.
 
 ## What the machine needs
 
@@ -40,7 +38,7 @@ Other commands:
 
 1. On a machine **with** internet, with the **same Linux and Python version** as the GPU machine,
    run `./run.sh --fetch`. Packages go to `wheels/`, the model to `models/`.
-2. Copy the whole folder (about 22 GB) to the GPU machine, for example on a USB disk.
+2. Copy the whole folder (about 22 GB) to the GPU machine.
 3. On the GPU machine, run `./run.sh`. It installs the packages from `wheels/` and starts the page.
 
 ## Settings (optional, set before `./run.sh`)
@@ -68,9 +66,6 @@ Example: `APP_CODE=lab123 ./run.sh --lan`
 
 ## Known limits
 
-- Linux and NVIDIA only. Windows, Mac and AMD GPUs are not supported yet.
-- The face is kept for photos with clear, mostly frontal faces. Other photo types are still being tested.
+- Linux and NVIDIA only. Windows, Mac and AMD GPUs are not supported.
 - If an instruction is about the face itself (glasses, make-up), the page says so and offers the
   model's own version.
-
-Licences: FLUX.2 klein 4B is Apache-2.0. The YuNet face detector is MIT.
